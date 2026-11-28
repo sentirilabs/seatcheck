@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" width="960" height="200" role="img" aria-label="sentiri/seatcheck — Sentiri Labs">
+  <rect width="960" height="200" rx="4" fill="#1b1917" stroke="#2c2926" stroke-width="1"/>
+  <rect x="0" y="0" width="960" height="3" fill="#e0a84a"/>
+  <rect x="48" y="42" width="128" height="24" rx="2" fill="#161412" stroke="#2c2926"/>
+  <text x="112" y="58" text-anchor="middle" fill="#a6a29a" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12" letter-spacing="1">sentiri/labs</text>
+  <text x="48" y="114" fill="#ece9e2" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="400">sentiri/<tspan fill="#e0a84a">seatcheck</tspan></text>
+  <text x="48" y="152" fill="#a6a29a" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16">60-second agent-loop diagnostic probe for llama.cpp, vLLM, and Ollama seats.</text>
+  <circle cx="806" cy="54" r="4" fill="#7fb3a3"/>
+  <text x="818" y="58" fill="#7fb3a3" font-family="ui-monospace, 'SFMono-Regular', Consolas, monospace" font-size="12">6 live probes</text>
+</svg>

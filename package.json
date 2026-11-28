@@ -1,0 +1,62 @@
+{
+  "name": "@sentirilabs/seatcheck",
+  "version": "0.1.0",
+  "description": "Sentiri SeatCheck — 60-second diagnostic probe for local LLM servers (llama.cpp, vLLM, Ollama): checks KV-cache retention, tool_choice='none' salvage, tool-call parser fidelity, thinking-budget starvation, and parallel slot scaling.",
+  "author": "Sentiri Labs <tools@sentirilabs.com> (https://sentirilabs.com)",
+  "license": "MIT",
+  "homepage": "https://sentirilabs.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sentirilabs/seatcheck.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sentirilabs/seatcheck/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "bin": {
+    "sentiri-seatcheck": "./dist/cli.js",
+    "seatcheck": "./dist/cli.js"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "assets",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "node src/cli.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "sentiri",
+    "sentiri-labs",
+    "llm",
+    "local-llm",
+    "llama.cpp",
+    "vllm",
+    "ollama",
+    "kv-cache",
+    "tool-calling",
+    "agents",
+    "diagnostic",
+    "cli"
+  ],
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
