@@ -68,6 +68,7 @@ Once your local seat passes `seatcheck`, measure whether a new model, quant, or 
 
 <p align="center">
   Built by <strong><a href="https://sentirilabs.com">Sentiri Labs</a></strong> ·
+  <a href="https://x.com/SlipgateAU">@SlipgateAU</a> ·
   <a href="mailto:tools@sentirilabs.com">tools@sentirilabs.com</a> ·
   <a href="./LICENSE">MIT License</a>
 </p>
