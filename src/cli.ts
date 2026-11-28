@@ -1,12 +1,14 @@
 #!/usr/bin/env node
 import { mkdirSync, writeFileSync } from "node:fs";
+import { createRequire } from "node:module";
 import path from "node:path";
 import { parseArgs } from "node:util";
 import { ALL_PROBES, runAllProbes } from "./probes.ts";
 import { computeOverallStatus, renderMarkdownReport } from "./report.ts";
 import type { ProbeId, SeatReport } from "./types.ts";
 
-const VERSION = "0.1.0";
+const require = createRequire(import.meta.url);
+const { version: VERSION } = require("../package.json") as { version: string };
 
 const HELP = `Sentiri SeatCheck v${VERSION} — Sentiri Labs (https://sentirilabs.com)
 60-second diagnostic probe for local LLM servers (llama.cpp, vLLM, Ollama).

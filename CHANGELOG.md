@@ -2,6 +2,12 @@
 
 All notable changes to **Sentiri SeatCheck** are documented in this file.
 
+## [0.1.1] - 2026-11-28
+
+### Changed
+- Read CLI `--version` and `--help` version string dynamically from `package.json`.
+- Published via GitHub Actions OIDC Trusted Publishing with npm provenance.
+
 ## [0.1.0] - 2026-11-28
 
 ### Added
