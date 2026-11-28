@@ -1,6 +1,6 @@
 {
   "name": "@sentirilabs/seatcheck",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Sentiri SeatCheck — 60-second diagnostic probe for local LLM servers (llama.cpp, vLLM, Ollama): checks KV-cache retention, tool_choice='none' salvage, tool-call parser fidelity, thinking-budget starvation, and parallel slot scaling.",
   "author": "Sentiri Labs <tools@sentirilabs.com> (https://sentirilabs.com)",
   "license": "MIT",
